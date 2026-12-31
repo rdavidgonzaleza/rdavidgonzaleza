@@ -8,10 +8,9 @@ I’ve been working as a programmer for about three years and I've worked as a D
 
 At the moment, I’m working as a freelancer developer, building some peak projects using Flutter, Go, Spring, React and Angular. In the near future, I’m looking forward to exploring Kotlin and Swift, and continuing to grow as a developer across different technologies.
 
-* 🌍  I'm based in Cartagena, Colombia
+* I'm based in Cartagena, Colombia
 * ✉️  You can contact me at [rdavidgonzaleza@gmail.com](mailto:rdavidgonzaleza@gmail.com)
-* 🧠  I'm learning CI/CD and AI Agents with n8n!
-* ⚡  I really love my girlfriend
+* I really love my girlfriend
 
 ### Skills
 
